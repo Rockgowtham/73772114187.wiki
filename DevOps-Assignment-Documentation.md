@@ -55,6 +55,10 @@ Screenshots Added Successfully.
 
 ## Q4: Create react app 8M
 ### 1.Create a basic react app 2M
+
+**npx create-react-app my-react-app**
+**cd my-react-app**
+
 ![Screenshot (62)](https://github.com/Rockgowtham/73772114187/assets/112768839/4d61b136-eb2f-4ee2-839f-8e3d5ad8a462)
 ### 2.Edit the app to display the below mentioned details: 2M
 ### a.Name:
@@ -62,11 +66,42 @@ Screenshots Added Successfully.
 ### c.Year:
 ### d.Register Number:
 ### e.Area of Interest:
+
+Edit the src/App.js file to include the specified details:
+**nano src/App.js**
+
+![image](https://github.com/Rockgowtham/73772114187/assets/112768839/43b1a694-31f6-483f-a99a-bcc486d7db19)
 ### 3.Test the app locally and take the screenshot 1M
+
+Open your browser and go to http://localhost:3000/. Verify that the app displays the specified details. Take a screenshot.
+
+**npm start**
+
 ![Screenshot (63)](https://github.com/Rockgowtham/73772114187/assets/112768839/52ccc0e5-d38c-4039-bbf8-47c7b8efd9de)
 ### 4.Deploy the same app in Github Pages 2M
+
+**npm install gh-pages --save-dev**
+Add the following scripts to your package.json file:
+// package.json
+{
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
+    // ... other scripts
+  }
+}
+
+**npm run deploy**
+
+
 ![Screenshot (65)](https://github.com/Rockgowtham/73772114187/assets/112768839/a8b79693-56e2-4915-aed4-36c14a454903)
 ![Screenshot (66)](https://github.com/Rockgowtham/73772114187/assets/112768839/380ca688-06d1-4145-8595-19a83f2fdd4d)
 Git Deployed Page Link:-[Click Here](https://rockgowtham.github.io/73772114187/)
 ### 5.Add the screenshot for each step in GitHub Wiki with the topics and commands 1M
+**Screenshots Added Successfully.**
 
+## Q5: Deploy the app in Github Pages via Jenkins 9M
+### 1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 3M
+
+### 2.Automate the deployment of above created code in this job. The job should be successfully executed 3M
+### 3.Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
