@@ -4,26 +4,63 @@ Welcome to the 73772114187 wiki!
 
 ## Q1: Virtualization
 ### 1.Download and install Virtual Box 2M
+Visit the official [VirtualBox website](https://www.virtualbox.org/) and download the installer for your operating system. Follow the installation instructions.
 ![image](https://github.com/Rockgowtham/73772114187/assets/112768839/e5a04a13-2570-4468-8a91-75b70bccb7e1)
 ### 2.Download the Ubuntu VM from osboxes.org (https://www.osboxes.org/) 2M
 ###    a.Image: Ubuntu 23.10 Mantic Minotaur
 ###    b.Type: VirtualBox (VDI) 64bit
 
+1)Visit [osboxes.org](https://www.osboxes.org/).
+
+2)Navigate to the "Ubuntu" section.
+
+3)Download the Ubuntu 23.10 Mantic Minotaur VirtualBox (VDI) image.
 ![image](https://github.com/Rockgowtham/73772114187/assets/112768839/e064c028-4a29-4060-bd41-00452f6d9014)
 
 ### 3.Import the Ubuntu VM in the virtual box by creating a new VM 3M
+
+1)Open VirtualBox and click on "New" to create a new virtual machine.
+
+2)Enter a name for the VM (e.g., Ubuntu 23.10).
+
+3)Choose "Linux" as the type and "Ubuntu (64-bit)" as the version.
+
+4)Click "Next" and allocate memory (RAM) for the VM.
+
+5)Choose "Use an existing virtual hard disk file" and select the downloaded VDI file.
+
+6)Click "Create" to finish creating the VM.
+
+7)Select the newly created VM and click "Start" to launch the Ubuntu VM.
 ![image](https://github.com/Rockgowtham/73772114187/assets/112768839/16218a35-c120-4d5c-8888-ca5ce14e689f)
 
-### 4.Take the screenshot of the login screen of the Ubuntu OS. (This needs to be documented in the GitHub Wiki) 1M
 
+### 4.Take the screenshot of the login screen of the Ubuntu OS. (This needs to be documented in the GitHub Wiki) 1M
+Once the VM is started, it will boot into the Ubuntu login screen.
 ![image](https://github.com/Rockgowtham/73772114187/assets/112768839/cdaa9f86-3c70-41cf-a3ca-2a7b24a36336)
+
 
 ## Q2: Git + GitHub 8M
 ### 1.Install Git in the Ubuntu VM and take the screenshot of git version that you have installed. 1M
+
+**Install Git**
+sudo apt update
+sudo apt install git -y
+
+**Verify Git version**
+git --version
+
 ![image](https://github.com/Rockgowtham/73772114187/assets/112768839/a997dd1f-939b-4efb-b76e-3d93819b489f)
 ### 2.Create GitHub account with personal mail ID. 1M
+Visit [GitHub](https://github.com/) and sign up for an account using your personal email.
 ![image](https://github.com/Rockgowtham/73772114187/assets/112768839/14f98d93-a677-48e4-855c-a0488954d5f5)
 ### 3.Create a remote repo in Github account with the name as register_number. 1M
+1)Log in to your GitHub account.
+
+2)Click the "+" icon in the top right corner and choose "New repository."
+
+3)Set the repository name as register_number and follow the instructions to create the repository.
+
 ![image](https://github.com/Rockgowtham/73772114187/assets/112768839/0d2c619a-db2d-438d-86df-e84710e3d989)
 ### 4.Create a file with in the format register_number.txt: 1M
 ### a.Name:
@@ -31,19 +68,50 @@ Welcome to the 73772114187 wiki!
 ### c.Year:
 ### d.Register Number:
 ### e.Area of Interest:
+Create a file named register_number.txt with the specified format using a text editor of your choice.
 ![Screenshot (57)](https://github.com/Rockgowtham/73772114187/assets/112768839/4dc9ac87-cb14-4ed6-8aba-4d8df3a099bb)
 ### 5.Add the file to the staging area. 1M
+**Inside the directory where the file is located**
+git add register_number.txt
 ![Screenshot (57)](https://github.com/Rockgowtham/73772114187/assets/112768839/19e063cb-6a08-4e05-a659-8b7ddeddb467)
 ### 6.Commit the file to the repo. 1M
+git commit -m "Add register_number.txt file"
 ![Screenshot (57)](https://github.com/Rockgowtham/73772114187/assets/112768839/c16d1bd2-744f-424b-b672-be6ef2e42b42)
 ### 7.Push the file to the remote repo. 1M
+git push origin master
 ![Screenshot (57)](https://github.com/Rockgowtham/73772114187/assets/112768839/39ef3f58-259c-419b-8cb6-dc05798bb232)
 ![Screenshot (56)](https://github.com/Rockgowtham/73772114187/assets/112768839/8e96ff3f-caca-4640-bba4-100ac2ddc189)
 ![Screenshot (55)](https://github.com/Rockgowtham/73772114187/assets/112768839/a37e1fe4-fc0d-47dd-8cb4-2a8068755ec8)
 ### 8.Add the screenshot for each step in GitHub Wiki with the topics and commands. 1M
 Screenshots Added Sucessfully.
+
+
 ## Q3: Jenkins 8M
 ### 1.Download and install Jenkins in the Ubuntu VM 2M
+**Update package list**
+sudo apt update
+
+**Install Java Development Kit (JDK)**
+sudo apt install openjdk-8-jdk -y
+
+**Import the GPG keys of the Jenkins repository**
+wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -
+
+**Add the Jenkins repository to the system**
+sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
+
+**Update the package list again**
+sudo apt update
+
+**Install Jenkins**
+sudo apt install jenkins -y
+
+**Start Jenkins service**
+sudo systemctl start jenkins
+
+**Enable Jenkins to start on boot**
+sudo systemctl enable jenkins
+
 ![Screenshot from 2023-11-15 21-13-58](https://github.com/Rockgowtham/73772114187/assets/112768839/7856ade0-b1ee-49e6-9ce3-912be3a38bb6)
 ![Screenshot from 2023-11-15 21-37-51](https://github.com/Rockgowtham/73772114187/assets/112768839/3cec938e-1ed1-4344-ba8c-15441097cc94)
 ### 2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage 3M
@@ -81,6 +149,7 @@ Open your browser and go to http://localhost:3000/. Verify that the app displays
 ### 4.Deploy the same app in Github Pages 2M
 
 **npm install gh-pages --save-dev**
+
 Add the following scripts to your package.json file:
 // package.json
 {
@@ -106,29 +175,88 @@ Git Deployed Page Link:-[Click Here](https://rockgowtham.github.io/73772114187/)
 ### 2.Automate the deployment of above created code in this job. The job should be successfully executed 3M
 ### 3.Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
 
+## Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M
+### Create a concise and engaging 3-minute video that provides a comprehensive overview of any one of the topics in the given syllabus of DevOps.
+
+**My Topic for video creation is ANSIBLE- The Powerful Automation Tool**
+
+GOOGLE DRIVE LINK :-[Click Here](https://drive.google.com/file/d/1eEErwZ5iqoeKHlAsRj1ByDDMbNaMwf9Z/view?usp=drive_link)
+
+
 # Assignment #2
 
 ## Q1: Configuration Management | Ansible 8M
 ### 1.Download and install Ansible in the Ubuntu VM 1M
+**Update package list**
+sudo apt update
+
+**Install Ansible**
+sudo apt install ansible -y
+
 ![Screenshot (70)](https://github.com/Rockgowtham/73772114187/assets/112768839/f9539bc6-4338-403d-9181-91da80474500)
 ### 2.Write a playbook to perform the below mentioned things: 5M
 ### a.Create a file named Registration_Number.txt 
 ### b.Create a file named Registration_Number
 ### c.Install the package called tree
+Create a new file named ansible_playbook.yml with the above content.
 ![Screenshot (71)](https://github.com/Rockgowtham/73772114187/assets/112768839/9bd3213f-ba37-4e60-82bf-d7a5df91f326)
 ### 3.Commit the Ansible playbook to GitHub repo 1M
+**Initialize a new Git repository (if not already initialized)**
+git init
+
+**Add the playbook to the staging area**
+git add ansible_playbook.yml
+
+**Commit the changes**
+git commit -m "Add Ansible playbook to create files and install tree"
+
 ![Screenshot (72)](https://github.com/Rockgowtham/73772114187/assets/112768839/771e083a-b302-4ffc-b7b2-dffee1d848d6)
 ![Screenshot (73)](https://github.com/Rockgowtham/73772114187/assets/112768839/c9501b67-83bf-40d0-8bed-1678de94cef2)
 ### 4.Document all the steps with screenshots in GitHub Wiki 1M
 Screenshots added Successfully.
+
+
 ## Q2: Containerization and Orchestration | Docker 7M
 ### 1.Download and install Docker in the Ubuntu VM 1M
+**Update package list**
+sudo apt update
+
+**Install prerequisites**
+sudo apt install apt-transport-https ca-certificates curl software-properties-common -y
+
+**Add Docker's GPG key**
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+**Add Docker repository**
+echo "deb [signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+**Install Docker**
+sudo apt update
+sudo apt install docker-ce docker-ce-cli containerd.io -y
+
+**Start Docker service**
+sudo systemctl start docker
+
+**Enable Docker to start on boot**
+sudo systemctl enable docker
+
 ### 2.Create an account in DockerHub with the personal email ID 1M
+Visit [DockerHub](https://hub.docker.com/) and sign up for an account using your personal email.
 ![Screenshot (77)](https://github.com/Rockgowtham/73772114187/assets/112768839/5ac7ff01-9737-4a59-836a-ac0169689935)
 ### 3.Do the following things in the Docker: 4M
 ### a.Pull the image called alpine
 ### b.Tag the alpine image with your register_number
 ### c.Push the new image to the dockerhub
+**Pull the alpine image**
+docker pull alpine
+
+**Tag the alpine image with your register_number**
+docker tag alpine your-dockerhub-username/register_number
+
+**Push the new image to DockerHub**
+docker login -u your-dockerhub-username
+docker push your-dockerhub-username/register_number
+
 ![Screenshot (75)](https://github.com/Rockgowtham/73772114187/assets/112768839/bca77b01-6322-44ef-b2f6-9e4ca5a63086)
 ![Screenshot (76)](https://github.com/Rockgowtham/73772114187/assets/112768839/e31422e0-b029-4feb-a306-804deeb26a8b)
 ### 4.Document all the steps with screenshots in GitHub Wiki 1M
