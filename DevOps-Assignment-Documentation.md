@@ -105,3 +105,33 @@ Git Deployed Page Link:-[Click Here](https://rockgowtham.github.io/73772114187/)
 
 ### 2.Automate the deployment of above created code in this job. The job should be successfully executed 3M
 ### 3.Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
+
+# Assignment #2
+
+## Q1: Configuration Management | Ansible 8M
+### 1.Download and install Ansible in the Ubuntu VM 1M
+![Screenshot (70)](https://github.com/Rockgowtham/73772114187/assets/112768839/f9539bc6-4338-403d-9181-91da80474500)
+### 2.Write a playbook to perform the below mentioned things: 5M
+### a.Create a file named Registration_Number.txt 
+### b.Create a file named Registration_Number
+### c.Install the package called tree
+![Screenshot (71)](https://github.com/Rockgowtham/73772114187/assets/112768839/9bd3213f-ba37-4e60-82bf-d7a5df91f326)
+### 3.Commit the Ansible playbook to GitHub repo 1M
+![Screenshot (72)](https://github.com/Rockgowtham/73772114187/assets/112768839/771e083a-b302-4ffc-b7b2-dffee1d848d6)
+![Screenshot (73)](https://github.com/Rockgowtham/73772114187/assets/112768839/c9501b67-83bf-40d0-8bed-1678de94cef2)
+### 4.Document all the steps with screenshots in GitHub Wiki 1M
+Screenshots added Successfully.
+## Q2: Containerization and Orchestration | Docker 7M
+### 1.Download and install Docker in the Ubuntu VM 1M
+### 2.Create an account in DockerHub with the personal email ID 1M
+![Screenshot (77)](https://github.com/Rockgowtham/73772114187/assets/112768839/5ac7ff01-9737-4a59-836a-ac0169689935)
+### 3.Do the following things in the Docker: 4M
+### a.Pull the image called alpine
+### b.Tag the alpine image with your register_number
+### c.Push the new image to the dockerhub
+![Screenshot (75)](https://github.com/Rockgowtham/73772114187/assets/112768839/bca77b01-6322-44ef-b2f6-9e4ca5a63086)
+![Screenshot (76)](https://github.com/Rockgowtham/73772114187/assets/112768839/e31422e0-b029-4feb-a306-804deeb26a8b)
+### 4.Document all the steps with screenshots in GitHub Wiki 1M
+Screenshots added successfully.
+
+
