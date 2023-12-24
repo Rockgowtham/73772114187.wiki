@@ -171,9 +171,13 @@ Git Deployed Page Link:-[Click Here](https://rockgowtham.github.io/73772114187/)
 
 ## Q5: Deploy the app in Github Pages via Jenkins 9M
 ### 1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 3M
-
+![Screenshot (96)](https://github.com/Rockgowtham/73772114187/assets/112768839/c28f8aa0-1f5d-4868-82cc-905a2a95f462)
+![Screenshot (97)](https://github.com/Rockgowtham/73772114187/assets/112768839/f3801402-19a7-47af-895e-9f046055fcaf)
 ### 2.Automate the deployment of above created code in this job. The job should be successfully executed 3M
+![Screenshot (99)](https://github.com/Rockgowtham/73772114187/assets/112768839/5f6421a7-6af0-48ec-bb59-097d9fbad67c)
 ### 3.Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
+Screenshots Added Successfully...
+
 
 ## Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M
 ### Create a concise and engaging 3-minute video that provides a comprehensive overview of any one of the topics in the given syllabus of DevOps.
@@ -286,3 +290,25 @@ Screenshot added Successfully.
 ![Screenshot (103)](https://github.com/Rockgowtham/73772114187/assets/112768839/40273c62-8b17-4374-92d6-9e499464cac8)
 
 ### ## 4.Document all the steps in GitHub Wiki 1M
+Screenshot Added Successfully.
+
+## Q5: Poster Designing and Presentation: 
+
+**TOPIC:MAVEN TOOL**
+
+![Black and Orange Halloween Pumpkin Modern Infographic (1)_page-0002](https://github.com/Rockgowtham/73772114187/assets/112768839/22c04c4a-327f-45ed-b2c8-702654c7aea4)
+
+
+## Q6: Case Studies of Successful DevOps Implementations: 9M
+### Create a PPT by taking a real-world case studies of companies that have successfully implemented DevOps practices.
+
+PPT GOOGLE DRIVE LINK: [CLICK HERE](https://docs.google.com/presentation/d/131QCMNSayArhBspcS_W9YmncciHqMEcK/edit?usp=drive_link&ouid=105955625747348804905&rtpof=true&sd=true)
+
+## Q7: LinkedIn Post: 3M
+### Create a LinkedIn post with the below mentioned things: 
+
+[LINKEDIN POST](https://www.linkedin.com/posts/rockgowtham_devops-continuousintegration-automation-activity-7144705512511537152-jbys?utm_source=share&utm_medium=member_desktop)
+
+## Q8: Dev.to Post: 4M
+
+[DEV.TO POST](https://dev.to/rockgowtham/exploring-ansible-a-powerful-automation-tool-2646)
