@@ -263,3 +263,26 @@ docker push your-dockerhub-username/register_number
 Screenshots added successfully.
 
 
+## Q3: Prometheus 5M
+### 1.Download and install Prometheus in the Ubuntu VM 1M
+![Screenshot (78)](https://github.com/Rockgowtham/73772114187/assets/112768839/627c0778-4934-447c-a915-312825fe8c96)
+### 2.Configure Prometheus to scrape basic metrics from the machine itself. 1M
+![Screenshot (79)](https://github.com/Rockgowtham/73772114187/assets/112768839/1495c74a-fdaa-4e0e-968c-accaf14274a7)
+### 3.Confirm that Prometheus is up and running by accessing its web interface 1M
+![Screenshot (79)](https://github.com/Rockgowtham/73772114187/assets/112768839/c3d107b9-3021-4455-a938-bbe9778c9593)
+### 4.Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 1M
+![Screenshot (80)](https://github.com/Rockgowtham/73772114187/assets/112768839/3a9a92fb-37a1-4b9a-80ad-b68b2141e90e)
+### 5.Document all the steps in GitHub Wiki 1M
+Screenshot added Successfully.
+
+## Q4: Grafana 5M
+### ## 1.Download and install Grafana in the Ubuntu VM 1M
+![Screenshot (81)](https://github.com/Rockgowtham/73772114187/assets/112768839/67eaa11a-ff64-4bef-b511-34623e0f0e65)
+![Screenshot (82)](https://github.com/Rockgowtham/73772114187/assets/112768839/a478da60-d2da-4e9c-bd72-d56298d52dab)
+### ## 2.Configure Prometheus as a data source in Grafana. 1M
+![Screenshot (100)](https://github.com/Rockgowtham/73772114187/assets/112768839/8fe7e116-a123-49e5-9270-84b7feb852ee)
+![Screenshot (102)](https://github.com/Rockgowtham/73772114187/assets/112768839/aea96f4a-f1ff-4c5f-9cd3-6b6337953afc)
+### ## 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 2M
+![Screenshot (103)](https://github.com/Rockgowtham/73772114187/assets/112768839/40273c62-8b17-4374-92d6-9e499464cac8)
+
+### ## 4.Document all the steps in GitHub Wiki 1M
